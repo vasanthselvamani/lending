@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Lending Office",
+  "description": "Internal Lending Office Management System for Home Loan, LAP, Salary LAP, and Business LAP operations with CSV storage, Chart.js analytics, and PDFKit Sanction Letter & KFS generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
